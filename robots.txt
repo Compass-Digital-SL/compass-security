@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://compass-security.vercel.app/sitemap.xml

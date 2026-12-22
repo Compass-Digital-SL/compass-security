@@ -329,7 +329,7 @@ p{text-wrap:pretty}
   .to-top.over-form{opacity:0;visibility:hidden}
   .hero{min-height:0;display:block}
   .hero-photo{position:relative;inset:auto;display:block;height:min(58svh,130vw);min-height:330px}
-  .hero-photo img{object-position:50% 60%}
+  .hero-photo img{object-position:50% 40%}
   .hero-photo::after{background:linear-gradient(rgb(12 22 38/.7),transparent 26%,transparent 60%,var(--midnight))}
   .hero-row{display:block;padding-block:0 2.75rem;margin-top:-3.5rem}
   .hero-copy{padding-left:1.35rem}
